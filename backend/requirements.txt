@@ -1,0 +1,5 @@
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30
+openai>=1.50,<2.0
+pinecone>=5.4
+python-dotenv>=1.0
